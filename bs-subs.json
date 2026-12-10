@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T19:03:45Z",
+ "generatedAt": "2026-12-10T20:58:22Z",
  "source": "https://www.booksandspreadsheets.com",
  "note": "由 .github/workflows/sync-bs.yml 每日自动生成。数据来自 booksandspreadsheets.com；标 guessed 的书目是该站推测，仅供参考。",
  "companies": [
@@ -669,7 +669,7 @@
    "chargeMonths": [],
    "skipDeadline": "Last day of the month before renewal",
    "skipExample": "Email to to skip May Box by March 31st",
-   "skipPolicy": "1 skip per year (Skip the whole series)",
+   "skipPolicy": "1 series skip per calendar year (Skip the whole series)",
    "cost": "Tier 1 - £30; Tier 2 - £25 + shipping per month",
    "cycle": "May Box renews April 1st and ships by the end of May",
    "ships": "By the end of the month",
@@ -1005,7 +1005,7 @@
    ],
    "skipDeadline": "2nd of the month before",
    "skipExample": "Email to to skip June Box by May 2nd",
-   "skipPolicy": "1 skip per year (Skip the whole series)",
+   "skipPolicy": "1 series skip per calendar year (Skip the whole series)",
    "cost": "£25 + shipping bi-monthly",
    "cycle": "June Box renews May 3rd and ships by the end of June",
    "ships": "By the end of the month",
@@ -1218,7 +1218,7 @@
    ],
    "skipDeadline": "4th of the month before",
    "skipExample": "Email to skip May Box by 4th of April",
-   "skipPolicy": "3 skips allowed per year",
+   "skipPolicy": "3 skips allowed per calendar year",
    "cost": "£25 + shipping bi-monthly",
    "cycle": "May Box renews April 5th and ships by the end of May",
    "ships": "By the end of the month",

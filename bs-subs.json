@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T20:00:09Z",
+ "generatedAt": "2026-12-14T22:51:17Z",
  "source": "https://www.booksandspreadsheets.com",
  "note": "由 .github/workflows/sync-bs.yml 每日自动生成。数据来自 booksandspreadsheets.com；标 guessed 的书目是该站推测，仅供参考。",
  "companies": [
@@ -668,7 +668,7 @@
    "chargeDay": 1,
    "chargeMonths": [],
    "skipDeadline": "Last day of the month before renewal",
-   "skipExample": "Email to to skip May Box by March 31st",
+   "skipExample": "Fill out skip form for May Box by March 31st",
    "skipPolicy": "1 series skip per calendar year (Skip the whole series)",
    "cost": "Tier 1 - £30; Tier 2 - £25 + shipping per month",
    "cycle": "May Box renews April 1st and ships by the end of May",
@@ -1004,7 +1004,7 @@
     11
    ],
    "skipDeadline": "2nd of the month before",
-   "skipExample": "Email to to skip June Box by May 2nd",
+   "skipExample": "Fill out skip form for June Box by May 2nd",
    "skipPolicy": "1 series skip per calendar year (Skip the whole series)",
    "cost": "£25 + shipping bi-monthly",
    "cycle": "June Box renews May 3rd and ships by the end of June",
@@ -1206,26 +1206,19 @@
   {
    "name": "The Broken Binding Sci-Fi & Fantasy",
    "slug": "broken-binding-sci-fi-%26-fantasy",
-   "renews": "5th of the month before (Feb, Apr, June, Aug, Oct, Dec)",
+   "renews": "5th of the month before",
    "chargeDay": 5,
-   "chargeMonths": [
-    2,
-    4,
-    6,
-    8,
-    10,
-    12
-   ],
+   "chargeMonths": [],
    "skipDeadline": "4th of the month before",
-   "skipExample": "Email to skip May Box by 4th of April",
-   "skipPolicy": "3 skips allowed per calendar year",
-   "cost": "£25 + shipping bi-monthly",
+   "skipExample": "Fill out skip form for May Box by 4th of April",
+   "skipPolicy": "9 skips allowed per calendar year",
+   "cost": "£24 + shipping monthly",
    "cycle": "May Box renews April 5th and ships by the end of May",
    "ships": "By the end of the month",
    "shipsFrom": "UK",
    "shipsTo": "Worldwide",
    "website": "https://thebrokenbindingsub.com/",
-   "note": "This box will be turning into a monthly box sometime in 2026. 9 skips will be allowed when this happens.",
+   "note": "",
    "boxes": [
     {
      "period": "2025-09",
@@ -1452,6 +1445,24 @@
       "其他：Ribbon Bookmark、Head & Tail Bands"
      ],
      "editionUrl": "https://www.booksandspreadsheets.com/special-editions/starfall-jamie-cass-the-broken-binding-sff"
+    },
+    {
+     "period": "2027-02",
+     "boxLabel": "February 2027 Box",
+     "company": "The Broken Binding Sci-Fi & Fantasy",
+     "bookTitle": "The Price of Fear",
+     "featureType": "Hardcover",
+     "cover": "https://static.wixstatic.com/media/88deaf_474172f926f8413096464ab6fab0ae03~mv2.jpeg",
+     "design": [
+      "硬壳：Custom",
+      "环衬：Illustrated",
+      "书口：Digitally Sprayed/Printed",
+      "封面工艺：Redesigned、Exclusive、Artwork",
+      "签名：Physical Signature",
+      "反向护封：Alternate Colorway of Standard Cover",
+      "其他：Ribbon Bookmark、Head & Tail Bands"
+     ],
+     "editionUrl": "https://www.booksandspreadsheets.com/special-editions/the-price-of-fear-miles-lyon-the-broken-binding-sff"
     }
    ]
   }
